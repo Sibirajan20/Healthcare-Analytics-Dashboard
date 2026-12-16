@@ -30,6 +30,7 @@ This project explores healthcare-related data through four analytical perspectiv
 ## Project Files
 
 - **Power BI report:** [Healthcare_Analytics_Dashboard.pbix](Dashboard/Healthcare_Analytics_Dashboard.pbix)
+- **Dataset:** [Healthcare_Analytics_Dataset.xlsx](Dataset/Healthcare_Analytics_Dataset.xlsx)
 - **Detailed documentation:** [Project Documentation](Documentation/Project_Documentation.md)
 - **Screenshots:** [Screenshots folder](Screenshots/)
 
@@ -38,7 +39,7 @@ This project explores healthcare-related data through four analytical perspectiv
 - Microsoft Power BI Desktop
 - Power Query
 - DAX (Data Analysis Expressions)
-- CSV / Excel source data, as applicable
+- Microsoft Excel
 
 ## Repository Structure
 
@@ -47,6 +48,7 @@ Healthcare-Analytics-Dashboard/
 ├── Dashboard/
 │   └── Healthcare_Analytics_Dashboard.pbix
 ├── Dataset/
+│   └── Healthcare_Analytics_Dataset.xlsx
 ├── Documentation/
 │   └── Project_Documentation.md
 ├── Screenshots/
