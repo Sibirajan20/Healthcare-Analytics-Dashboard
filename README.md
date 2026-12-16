@@ -13,6 +13,26 @@ This project explores healthcare-related data through four analytical perspectiv
 3. **Doctor Performance Analytics** — analysis of doctor and department performance where the required fields are available.
 4. **Appointment Operations & Efficiency** — appointment volumes, status distribution, weekday demand, and department summaries where supported by the data.
 
+## Dashboard Preview
+
+### 1. Hospital Overview
+![Hospital Overview](Screenshots/Page1_Hospital_Overview.png)
+
+### 2. Patient Analytics
+![Patient Analytics](Screenshots/Page2_Patient_Analytics.png)
+
+### 3. Doctor Performance Analytics
+![Doctor Performance](Screenshots/Page3_Doctor_Performance.png)
+
+### 4. Appointment Operations & Efficiency
+![Appointment Operations](Screenshots/Page4_Appointment_Operations.png)
+
+## Project Files
+
+- **Power BI report:** [Healthcare_Analytics_Dashboard.pbix](Dashboard/Healthcare_Analytics_Dashboard.pbix)
+- **Detailed documentation:** [Project Documentation](Documentation/Project_Documentation.md)
+- **Screenshots:** [Screenshots folder](Screenshots/)
+
 ## Tools and Technologies
 
 - Microsoft Power BI Desktop
@@ -25,13 +45,17 @@ This project explores healthcare-related data through four analytical perspectiv
 ```text
 Healthcare-Analytics-Dashboard/
 ├── Dashboard/
+│   └── Healthcare_Analytics_Dashboard.pbix
 ├── Dataset/
 ├── Documentation/
+│   └── Project_Documentation.md
 ├── Screenshots/
+│   ├── Page1_Hospital_Overview.png
+│   ├── Page2_Patient_Analytics.png
+│   ├── Page3_Doctor_Performance.png
+│   └── Page4_Appointment_Operations.png
 └── README.md
 ```
-
-The Power BI report, screenshots, and shareable source data will be added as they are provided.
 
 ## Data and Privacy
 
